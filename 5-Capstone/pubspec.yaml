@@ -1,0 +1,9 @@
+name: package_demo
+description: "A simple demo using packages"
+
+environment:
+  sdk: '^3.0.0'
+
+dependencies:
+  intl: any
+  characters: ^1.3.0
